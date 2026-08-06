@@ -1,58 +1,43 @@
-# 👋 Merhaba, ben Emre Aytekin
+Hi there 👋 I'm **Naim Emre Aytekin**
 
-Flutter ve Dart ile mobil uygulamalar geliştiriyorum.  
-Kullanıcı dostu, sade ve modern arayüzlere sahip dijital ürünler üretmeye odaklanıyorum.
+I'm a passionate **Software Engineer** and **UI/UX Enthusiast** specializing in cross-platform mobile development and modern web technologies. I love building performant, offline-first, and beautiful applications.
 
-Şu anda geliştirdiğim ana projem:
+---
 
-## 🍽️ Yemekte Ne Var?
+### 🚀 About Me
 
-**Yemekte Ne Var?**, KYK ve üniversite yemekhane menülerini kullanıcıların hızlı, sade ve modern bir arayüzle takip edebilmesi için geliştirilmiş bir mobil uygulamadır.
+- 📱 **Mobile Development:** Flutter, Dart
+- 💻 **Web Development:** Next.js, HTML, CSS, JavaScript
+- 🎨 **UI/UX Design:** Crafting beautiful and intuitive user experiences.
+- 🌐 **Portfolio:** [naimemreaytekin.site](https://naimemreaytekin.site)
 
-Uygulama sayesinde kullanıcılar günlük kahvaltı ve akşam yemeği menülerini görüntüleyebilir, favori yemeklerini takip edebilir ve menüler hakkında daha pratik bilgi alabilir.
+---
 
-🌐 Website: https://yemektenevar.site  
-📩 E-posta: yemektenevariletisim@gmail.com
-
-## 🚀 Uygulama Özellikleri
-
-- Günlük kahvaltı ve akşam yemeği menüleri
-- Favori yemek sistemi
-- Modern ve sade kullanıcı arayüzü
-- Açık ve koyu tema desteği
-- Farklı tema seçenekleri
-- Admin panel ile menü yönetimi
-- Bildirim sistemi
-- Google Play yayın süreci
-
-## 🛠️ Kullandığım Teknolojiler
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Firestore](https://img.shields.io/badge/Firestore-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-## 📌 İlgi Alanlarım
-
-- Mobil uygulama geliştirme
-- Flutter uygulamaları
-- Firebase tabanlı sistemler
-- UI/UX tasarım
-- Google Play Console süreçleri
-- Dijital ürün geliştirme
-
-## 🌐 Bağlantılar
+### 🛠️ Tech Stack & Tools
 
 <p align="left">
-  <a href="https://yemektenevar.site">
-    <img src="https://img.shields.io/badge/Website-yemektenevar.site-8B0000?style=for-the-badge&logo=google-chrome&logoColor=white" />
-  </a>
-  <a href="mailto:yemektenevariletisim@gmail.com">
-    <img src="https://img.shields.io/badge/Email-İletişim-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
 </p>
 
 ---
 
-⭐ Geliştirdiğim projeleri ve çalışmalarımı inceleyebilirsiniz.
+### 🌟 Featured Projects
+
+- 📄 **[Lensify (Scanify)](https://github.com/emreaytekxn/lensify)** - A 100% offline, smart document scanner built with Flutter. Features on-device OCR, Biometric Security, PDF Generation, and more!
+
+---
+
+### 📊 GitHub Stats
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=emreaytekxn&show_icons=true&theme=radical" alt="emreaytekxn's GitHub stats" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=emreaytekxn&layout=compact&theme=radical" alt="Top Languages" height="150" />
+</p>
+
+---
+*Check out my [website](https://naimemreaytekin.site) for more detailed information about my work!*
