@@ -1,12 +1,10 @@
 <div align="center">
 
-# Naim Emre Aytekin
+# nika
 
 Systems & Cross-Platform Software Engineer
 
-[![Website](https://img.shields.io/badge/Website-naimemreaytekin.site-000000?style=flat-square&logo=google-chrome&logoColor=white)](https://naimemreaytekin.site)
 [![GitHub](https://img.shields.io/badge/GitHub-nikatheproffesor-000000?style=flat-square&logo=github&logoColor=white)](https://github.com/nikatheproffesor)
-[![Email](https://img.shields.io/badge/Email-emreaytekxn@gmail.com-000000?style=flat-square&logo=gmail&logoColor=white)](mailto:emreaytekxn@gmail.com)
 [![Location](https://img.shields.io/badge/Location-T%C3%BCrkiye-000000?style=flat-square)](https://github.com/nikatheproffesor)
 
 </div>
@@ -57,5 +55,5 @@ Systems & Cross-Platform Software Engineer
 ---
 
 <div align="center">
-  <sub>Naim Emre Aytekin &bull; <a href="https://github.com/nikatheproffesor">github.com/nikatheproffesor</a></sub>
+  <sub>nika &bull; <a href="https://github.com/nikatheproffesor">github.com/nikatheproffesor</a></sub>
 </div>
