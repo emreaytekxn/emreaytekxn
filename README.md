@@ -28,15 +28,15 @@ I'm a passionate **Software Engineer** and **UI/UX Enthusiast** specializing in 
 
 ### 🌟 Featured Projects
 
-- 📄 **[Lensify (Scanify)](https://github.com/emreaytekxn/lensify)** - A 100% offline, smart document scanner built with Flutter. Features on-device OCR, Biometric Security, PDF Generation, and more!
+- 📄 **[Lensify (Scanify)](https://github.com/nikatheproffesor/lensify)** - A 100% offline, smart document scanner built with Flutter. Features on-device OCR, Biometric Security, PDF Generation, and more!
 
 ---
 
 ### 📊 GitHub Stats
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=emreaytekxn&show_icons=true&theme=radical" alt="emreaytekxn's GitHub stats" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=emreaytekxn&layout=compact&theme=radical" alt="Top Languages" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api?username=nikatheproffesor&show_icons=true&theme=radical" alt="nikatheproffesor's GitHub stats" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nikatheproffesor&layout=compact&theme=radical" alt="Top Languages" height="150" />
 </p>
 
 ---
